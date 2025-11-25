@@ -1,0 +1,16 @@
+<contatos>
+  <contato>
+    <id>1</id>
+    <nome>Enzo</nome>
+    <email>enzin@email.com</email>
+    <telefone>111111111</telefone>
+    <nascimento>2006-03-17</nascimento>
+  </contato>
+  <contato>
+    <id>2</id>
+    <nome>Cris</nome>
+    <email>cris@email.com</email>
+    <telefone>222222222</telefone>
+    <nascimento>1980-04-27</nascimento>
+  </contato>
+</contatos>

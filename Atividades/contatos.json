@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nome": "Enzo",
+    "email": "enzin@email.com",
+    "telefone": "111111111",
+    "nascimento": "2006-03-17"
+  },
+  {
+    "id": 2,
+    "nome": "Cris",
+    "email": "cris@email.com",
+    "telefone": "222222222",
+    "nascimento": "1980-04-27"
+  }
+]
